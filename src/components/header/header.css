@@ -1,0 +1,41 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+
+.App-logo {
+  height: 100px;
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  font-size: 20px;
+  color: white;
+}
+
+nav {
+  width: 60%;
+}
+
+ul {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+li {
+    color: #fff;
+    transition: .4s;
+}
+
+li:hover {
+    color: rgb(2, 204, 2);
+}
